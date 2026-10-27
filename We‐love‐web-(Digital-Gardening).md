@@ -2,7 +2,7 @@
 **Het idee is om het oude internet van de jaren 80/90 terug te brengen, maar dan in een modern jasje.**
 
 - Vintage kleuren, dikke computers en alles was heel langzaam.
-- Je startte je computer op met een prompt (een scherm waar je zelf opdrachten typt)
+- Je startte je computer op met een prompt (een scherm waar je zelf opdrachten typt).
 - Websites werden toen gemaakt met tabellen.
 
 ## Digital gardening
